@@ -36,7 +36,7 @@ If a small bar appears at the bottom of your browser asking what to do with the 
 
 Open your Home Assistant page in a browser on the same Windows computer. Go to **HACS** in the sidebar, open the menu (the three dots in the top right), and choose **Custom repositories**. In the window that appears, paste the address of the project:
 
-`https://github.com/daitri171101/ha-sidebar-mini-player`
+`https://github.com/daitri171101/ha-sidebar-mini-player/releases`
 
 Set the category to **Dashboard** (sometimes shown as **Lovelace** or **Frontend**), then confirm. The mini player now appears in your HACS search results. Open it and click **Download**.
 
